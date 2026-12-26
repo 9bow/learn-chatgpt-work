@@ -29,6 +29,8 @@
       "sharp"
     ],
     "overrides": {
+      "katex": "^0.19.2",
+      "postcss-selector-parser": "^6.1.6",
       "css-what": "^8.1.0",
       "domutils": "^4.1.2",
       "@astrojs/mdx": "~8.1.0",
@@ -36,7 +38,7 @@
       "dompurify": "^3.5.2",
       "es-toolkit": "^1.53.1",
       "picomatch": ">=4.0.4",
-      "smol-toml": ">=1.6.1",
+      "smol-toml": "^1.9.1",
       "sharp": "^0.35.6"
     }
   }
