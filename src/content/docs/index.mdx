@@ -3,7 +3,7 @@ title: ChatGPT Work 학습 사이트
 description: ChatGPT Work의 최신 기능을 업무와 일상에 적용하는 방법을 배우는 한국어 학습 사이트
 template: splash
 hero:
-  tagline: 질문에 답하는 AI에서, 결과물을 완성하는 AI로. ChatGPT Work의 Plan 모드·플러그인·스킬·예약 작업·Sites를 실무 예시와 함께 익힙니다.
+  tagline: 한 대화에서 질문을 이어 가며 보고서를 만들고, 반복 업무를 예약하고, Sites로 결과를 공유합니다.
   actions:
     - text: 학습 시작하기
       link: /learn-chatgpt-work/01-intro/1-1-what-is-chatgpt-work/
@@ -16,6 +16,9 @@ hero:
 ---
 
 import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+
+[2026년 12월 14일 발표](https://learn.chatgpt.com/docs/whats-new/chat-and-work) 이후 Chat과 Work가 순차적으로 통합되고 있습니다.
+이 과정에서 Work는 ChatGPT로 결과물을 만드는 업무 기능을 뜻합니다. Work 탭이 없어도 통합 화면에서는 같은 대화에서 바로 실습할 수 있습니다.
 
 ## 누구를 위한 사이트인가
 
@@ -35,7 +38,7 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
   <LinkCard
     title="01. ChatGPT Work 입문"
     href="/learn-chatgpt-work/01-intro/1-1-what-is-chatgpt-work/"
-    description="Chat · Work · Codex의 차이, 플랜과 플랫폼별 가용성, 로컬/클라우드 선택, 현재 모델 선택과 크레딧"
+    description="Chat과 Work 통합, Codex와의 차이, 플랜과 플랫폼별 가용성, 로컬/클라우드 선택, 현재 모델 선택과 크레딧"
   />
   <LinkCard
     title="02. 결과물 만들기"
@@ -45,7 +48,7 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
   <LinkCard
     title="03. 에이전트와 함께 일하기"
     href="/learn-chatgpt-work/03-working-with-agent/3-1-plan-mode/"
-    description="Plan 모드로 접근법 합의, 진행 중 개입과 승인, 장시간 작업과 알림, 서브에이전트 병렬 처리"
+    description="Plan 모드로 접근법 합의, 진행 중 개입과 승인, Persistent 모드와 Goal 모드, dot과 알림, 서브에이전트 병렬 처리"
   />
   <LinkCard
     title="04. 프롬프팅과 컨텍스트"
@@ -83,7 +86,7 @@ import { LinkCard, CardGrid } from '@astrojs/starlight/components';
 
 - **출처가 확인된 사실만** 씁니다. 모든 챕터 하단에 OpenAI 공식 문서·발표 링크를 남깁니다.
 - **검증 불가능한 수치는 쓰지 않습니다.** "생산성 N배" 같은 표현 대신 기능의 동작 방식을 설명합니다.
-- **기능은 변합니다.** 이 사이트의 내용은 2026년 10월 23일 확인 기준이며, 플랜·지역·워크스페이스 설정에 따라
+- **기능은 변합니다.** 통합 화면, 모델, 사용량과 장시간 작업 안내는 2026년 12월 26일 확인했으며, 플랜·지역·워크스페이스 설정에 따라
   보이는 기능이 다를 수 있습니다. 각 챕터의 참고 링크에서 최신 상태를 확인하세요.
 - 영문 용어는 **원어를 괄호로 병기**합니다(예: 예약 작업(scheduled tasks)).
 - 모든 챕터에 공식 문서의 화면 이미지, 생성 교육용 도해 또는 비교표 등 **시각 자료를 포함**하고,

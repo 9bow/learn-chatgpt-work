@@ -1,12 +1,12 @@
 # 용어 기준
 
-이 사이트는 [AI/ML 용어집](https://poc.terms.kr/llms.txt)의 수록 용어를 우선 사용한다.
+이 사이트는 [AI/ML 용어집](https://terms.kr/llms.txt)의 수록 용어를 우선 사용한다.
 아래는 2026-08-28에 해당 용어집에 수록되지 않아, ChatGPT Work 문맥에서 추가로 정의한 용어다.
 제품명과 UI 명칭은 불필요하게 번역하지 않는다.
 
 | 용어 | 권장 표기 | 이 사이트에서의 뜻 | 근거 |
 |---|---|---|---|
-| ChatGPT Work | ChatGPT Work | ChatGPT에서 결과물과 업무 흐름을 중심으로 작업하는 사용 표면 | [Get started](https://learn.chatgpt.com/docs/get-started-with-work) |
+| ChatGPT Work | ChatGPT Work | ChatGPT에서 결과물을 만들고 업무를 처리하는 기능을 가리키던 탭 이름. 통합 화면에서는 같은 대화에서 사용한다 | [Chat and Work](https://learn.chatgpt.com/docs/whats-new/chat-and-work) |
 | Plan mode | Plan 모드 | 실행 전에 접근법을 검토하고 합의하는 작업 모드 | [Long-running work](https://learn.chatgpt.com/docs/long-running-work) |
 | subagent | 서브에이전트 | 특정 역할을 맡아 병렬로 작업하는 하위 에이전트 | [Subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) |
 | plugin | 플러그인 | ChatGPT 또는 Codex 기능을 확장하는 설치 가능한 패키지 | [Plugins](https://learn.chatgpt.com/docs/plugins) |
@@ -36,3 +36,12 @@
 | workspace connection | 워크스페이스 연결 | 조직이 관리하는 앱 계정을 사용하도록 허용하는 연결 | [Workspace connections](https://learn.chatgpt.com/docs/enterprise/shared-connections) |
 | Agent Security | Agent Security | 작업 조정과 실행 환경의 정책을 관리하는 관리자 화면 | [Agent Security](https://learn.chatgpt.com/docs/enterprise/agent-security) |
 | Ultrafast | Ultrafast | 지원 모델의 출력 속도를 높이는 별도 사용량 설정 | [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) |
+
+2026-12-26에 terms.kr에서 별도 항목을 찾지 못한 제품 용어를 추가했다.
+
+| 용어 | 권장 표기 | 이 사이트에서의 뜻 | 근거 |
+|---|---|---|---|
+| Instant | Instant | 간단한 질문에 빠르게 답하는 설정. 복잡한 작업에서는 추론 수준이 높아질 수 있다 | [Chat and Work](https://learn.chatgpt.com/docs/whats-new/chat-and-work) |
+| usage allowance | 사용 한도 | 플랜에 포함된 사용량. 일부 계정은 ChatGPT와 Codex가 이 한도를 공유한다 | [Pricing](https://learn.chatgpt.com/docs/pricing) |
+| Persistent mode | Persistent 모드 | Codex가 사용자의 추가 요청 없이 여러 단계를 계속 수행할 수 있는 모드 | [Long-running work](https://learn.chatgpt.com/docs/long-running-work) |
+| Skydive | Skydive | 음성이나 글로 받은 요청에 따라 화면 속 앱을 실시간으로 조작하는 기능 | [Skydive](https://learn.chatgpt.com/docs/features/skydive) |
