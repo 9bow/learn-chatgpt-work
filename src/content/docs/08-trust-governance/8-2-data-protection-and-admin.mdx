@@ -17,7 +17,7 @@ references:
     accessed: "2026-10-23"
   - title: "ChatGPT Work admin FAQ"
     url: "https://learn.chatgpt.com/docs/enterprise/work-admin-faq"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
   - title: "Governance"
     url: "https://learn.chatgpt.com/docs/enterprise/governance"
     accessed: "2026-10-23"
@@ -136,7 +136,7 @@ Action control을 지원하는 커넥터에서는 관리자가 **모든 행동 �
   light="/images/official/app/plugins-directory.webp"
   dark="/images/official/app/plugins-directory-dark.webp"
   alt="ChatGPT 데스크톱 앱의 플러그인 디렉터리 화면"
-  caption="사용자에게 어떤 플러그인이 보이는지는 워크스페이스 설정이 결정한다. 목록이 비어 있다면 대개 관리자 정책 때문이다"
+  caption="문서 캡처 시점의 참고 화면. 사용자에게 어떤 플러그인이 보이는지는 워크스페이스 설정이 결정한다. 목록이 비어 있다면 대개 관리자 정책 때문이다"
   source="https://learn.chatgpt.com/docs/plugins"
 />
 
@@ -144,7 +144,8 @@ Action control을 지원하는 커넥터에서는 관리자가 **모든 행동 �
 
 공식 문서가 명시하는 관리자 제어 범위를 모으면 다음과 같다.
 
-- **ChatGPT Work 접근 자체.** 현재는 **Work Cloud**, **Work Local**, **Codex Local**의
+- **ChatGPT Work 접근 자체.** 적격 Enterprise·Edu의 기본 역할에는 관리자가 끄지 않는 한
+  Work가 포함된다. 현재는 **Work Cloud**, **Work Local**, **Codex Local**의
   별도 권한을 구분한다. Work Cloud의 로컬 컴퓨터 접근은 별도 허용이며 Codex Local을
   켜는 것이 선행 조건은 아니다. 브라우저와 코드·셸 네트워크 기능도 각각 검토한다.
 - **플러그인, 브라우저 사용, 네트워크 접근.** 공식 문서는 "워크스페이스 관리자가 ChatGPT
@@ -174,6 +175,15 @@ Work의 클라우드 컨테이너나 dot의 클라우드 컴퓨터에 자동으�
 필요한 경계가 실제로 적용되는지 허용·차단 사례로 시험한다.
 </ConceptCard>
 
+### 공유할 때 다시 확인할 권한
+
+| 작업 | 확인할 권한 |
+|---|---|
+| Page에서 직접 초대 삭제 | 상위 Page나 Space 또는 팀을 통해 여전히 접근할 수 있는지 확인한다 |
+| Sites에 외부 방문자 초대 | 방문 권한과 편집 권한, 각 방문자 본인의 연결 계정 권한을 구분한다 |
+| Work Sync 사용 | Work Cloud가 작업을 조정하므로 로컬 파일을 써도 모든 처리가 기기 안에서 끝나지는 않는다 |
+| dot에 로컬 작업 위임 | Work와 별도로 Use dots의 Allow local computer access를 확인한다 |
+
 ## 무엇이 기록되고 무엇이 기록되지 않나
 
 가시성 도구는 목적이 다르다. 거버넌스 문서는 "분석과 컴플라이언스 데이터는 서로 다른
@@ -184,6 +194,10 @@ Work의 클라우드 컨테이너나 dot의 클라우드 컴퓨터에 자동으�
 | Global Admin Console과 워크스페이스 분석 | 사용자·제품·모델별 도입과 크레딧 사용. Global Admin Console에서 Chat·Work·Codex 사용을 드릴다운할 수 있다 | 원시 감사 로그가 아니다. 대시보드 라벨로 영구적인 리포팅 계약을 만들지 말라고 문서가 권고한다 |
 | Compliance API | 지원되는 감사·조사 기록. Work Cloud의 로컬 접근은 `conversation_message`·`codex_log` 이벤트를 사용 | 제품·이벤트별 지원 범위가 다르다. 모든 로컬 행동의 완전한 기록이 아니며 스키마·보존은 현재 API 참조에서 확인한다 |
 | Analytics API | 프로그램으로 가져가는 집계 리포팅 | 워크플로별 정확한 비용 귀속으로 쓸 수 없다 |
+
+적격 Enterprise·Edu에서는 **Compliance Logs Platform**으로 Work의 사용자 입력과 에이전트
+응답을 확인할 수 있다. 연결 앱 호출은 별도로 기록되며, 활성 상태의 Library 파일은 지원되는
+전용 Compliance API로 확인한다. 관리자 FAQ에 명시된 로그 플랫폼의 보존 기간은 30일이다.
 
 [현재 감사 기록 안내](https://learn.chatgpt.com/docs/enterprise/compliance-api)에 따라 로컬 실행의
 OpenTelemetry(OTel) 이벤트는 Compliance API 기록과 별도로 수집한다. 대화가

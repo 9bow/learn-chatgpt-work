@@ -7,16 +7,16 @@
 
 ## 0. 프로젝트 좌표
 
-- 프로젝트 루트: `/Users/reserve/Workspace/learn-series/learn-chatgpt-work`
+- 아래 경로는 `learn-chatgpt-work` 저장소 루트를 기준으로 한다.
 - 챕터 파일: `src/content/docs/<섹션 디렉터리>/<챕터 슬러그>.mdx`
-- 1차 자료(로컬 사본):
-  - `SRC_DOCS = /private/tmp/claude-501/-Users-reserve-Workspace-learn-series-learn-chatgpt-work/c8dc9b01-5bdb-43ec-bfb9-0b8e9f4b2328/scratchpad/docs/`
+- 1차 자료의 로컬 사본은 작업별 임시 폴더에 둔다. 아래의 `<임시 폴더>`는 실제 저장 위치로 바꾼다.
+  - `SRC_DOCS = <임시 폴더>/docs/`
     → OpenAI 공식 제품 문서(`learn.chatgpt.com/docs/*`)의 마크다운 사본
-  - `SRC_WEB = /private/tmp/claude-501/-Users-reserve-Workspace-learn-series-learn-chatgpt-work/c8dc9b01-5bdb-43ec-bfb9-0b8e9f4b2328/scratchpad/src/`
+  - `SRC_WEB = <임시 폴더>/src/`
     → OpenAI Academy·발표 페이지 사본
-  - `.../scratchpad/chatgpt-work-raw.md` → `openai.com/chatgpt-work/` 제품 페이지 전문
+  - `<임시 폴더>/chatgpt-work-raw.md` → `openai.com/chatgpt-work/` 제품 페이지 전문
 - 이미지 인벤토리: `docs/image-inventory.md`
-- 최신 공식 출처 검토와 반영 범위: `docs/source-review-2026-10.md`
+- 2026년 10월에 검토한 [공식 출처](source-review-2026-10.md)와 [장별 검토 기록](content-audit-2026-10-05.md)
 
 **중요: 사실은 반드시 위 1차 자료에서 확인한 것만 쓴다.** 자료에 없는 기능·수치·화면을
 추측해서 쓰지 않는다. 자료가 부족하면 그 주제는 짧게 쓰고, 대신 자료에 있는 내용을 깊게 쓴다.
@@ -38,14 +38,15 @@
 1. **검증 불가능한 통계 금지.** 출처 없는 수치("생산성 40% 향상")는 절대 쓰지 않는다.
    1차 자료에 있는 수치(예: "플러그인 1,400개 이상", "Terra 20% 인하, Luna 80% 인하")만 쓰고
    출처를 남긴다.
-2. **날짜는 자료에 명시된 것만.** 이 사이트의 최신 사실 확인일은 **2026년 10월 23일**이다. 과거 발표·화면은 당시 자료로 구분한다.
+2. **날짜는 자료에 명시된 것만.** 최근 개정한 챕터의 사실 확인일은 **2026년 12월 26일**이다. 출처별 확인일은 각 챕터의 `accessed`에 기록한다. 과거 발표·화면은 당시 자료로 구분한다.
    기능 출시 시점을 쓸 때는 `whats-new.md`의 주차 표기를 근거로 쓴다.
 3. **가용성 문구를 반드시 붙인다.** 기능은 플랜·플랫폼·지역·워크스페이스 설정·롤아웃에 따라
    다르다. 챕터마다 최소 1회 이 취지를 밝힌다(공식 문서의 상투 문구:
    "Features depend on your plan, platform, region, rollout, and workspace settings").
 4. **명칭 주의:**
-   - `ChatGPT Work`는 ChatGPT 안의 모드다. "ChatGPT Work 앱"이라는 별도 앱은 없다.
-     정확히는 **ChatGPT 데스크톱 앱(macOS/Windows)·웹·모바일에서 Work로 전환**해 쓴다.
+   - 이 과정에서 `ChatGPT Work`는 ChatGPT로 결과물을 만드는 업무 기능을 뜻한다.
+     2026-12-14 발표 이후 통합 화면에서는 같은 대화에서 바로 사용한다. Work 탭이 따로 보이는
+     이전 화면을 설명할 때는 캡처 시점이나 화면 차이를 명시한다.
    - 2026-07-09에 **Codex 앱이 ChatGPT 데스크톱 앱으로 통합**됐다. 그래서 공식 문서 URL과
      일부 화면에는 아직 `codex`라는 경로·표기가 남아 있다. 이 점을 필요할 때 각주로 설명한다.
    - `Codex`는 지금도 **개발자용 뷰**로 별도 존재한다. Work와 기능이 겹치지만 화면이 다르다.
@@ -98,7 +99,9 @@ references:
   `sandboxing/auto-review`, `build-plugins`, `migrate-custom-gpts`, `dots`, `space/getting-started`, `space/pages`,
   `sites/creating-a-site`, `sites/data-and-connections`, `sites/publishing-and-sharing`,
   `sites/managing-a-site`, `enterprise/cloud-local-access`, `enterprise/agent-security`,
-  `enterprise/shared-connections`, `enterprise/teams`, `enterprise/compliance-api`
+  `enterprise/shared-connections`, `enterprise/teams`, `enterprise/compliance-api`,
+  `dots/controls`, `space/agents`, `space/collaboration`, `enterprise/sites`,
+  `whats-new/devday-2026`, `whats-new/chat-and-work`, `features/skydive`, `use-chatgpt-for-work`
 - `https://openai.com/chatgpt-work/`
 - `https://openai.com/business/`, `https://openai.com/business/pricing`,
   `https://openai.com/business/apps/`, `https://openai.com/business/workspace-agents/`

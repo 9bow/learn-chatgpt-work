@@ -20,15 +20,14 @@ references:
     accessed: "2026-10-23"
   - title: "Scale your team with workspace agents"
     url: "https://openai.com/business/workspace-agents/"
-    accessed: "2026-08-04"
+    accessed: "2026-10-05"
   - title: "Teams and Team Tasks"
     url: "https://learn.chatgpt.com/docs/enterprise/teams"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
 import ConceptCard from '../../../components/learning/ConceptCard.astro';
-import Quiz from '../../../components/learning/Quiz.tsx';
 
 ## 왜 개인 자동화에서 멈추면 안 되나
 
@@ -291,6 +290,23 @@ ChatGPT Enterprise와 Edu 관리자는 사용자 그룹이 접근할 수 있는 
 미래 실행을 막는 것이며 이미 실행 중인 작업을 중단한다고 가정하지 않는다. 팀 작업의 한도와
 사용자 개인 한도도 별개다.
 
+ChatGPT 팀의 구성원은 워크스페이스 그룹이나 Slack·Microsoft Teams 채널과 자동 동기화되지
+않는다. 팀에 공유된 Page·Space는 새 팀원도 해당 공유 권한을 상속하므로 함께 검토한다.
+
+| 확인할 것 | 검토 기준 |
+|---|---|
+| 실행 계정 | 어느 서비스 계정과 외부 앱 계정이 행동하는가 |
+| 구성원 | 새 구성원이 과거 실행과 생성 파일도 볼 수 있는가 |
+| 자료 | 필요한 연결과 원본 접근이 승인되어 있는가 |
+| 운영 | Run now로 시험하고 Previous runs의 실제 결과를 열었는가 |
+| 비용·중단 | 워크스페이스 크레딧과 팀 한도를 확인했는가 |
+
+```text
+[팀명]의 주간 보고를 Team Task 후보로 설계해 주세요.
+실행 계정, 승인된 연결, 자료 범위, 시간대, 결과 열람자와 중단 절차를 먼저 정리해 주세요.
+테스트용 Run now 결과를 검토하기 전에는 정기 실행을 시작하지 마세요.
+```
+
 ## 주의점
 
 - **잘 만든 에이전트도 사람의 판단이 필요하다.** 넓은 맥락, 작업의 중요도, 좋은
@@ -311,9 +327,4 @@ ChatGPT Enterprise와 Edu 관리자는 사용자 그룹이 접근할 수 있는 
 - 평문 설명 → 도구 선택 → 트리거 → 가드레일 순서로 만들고, 미리보기로 다듬어 공유한다.
 - 관리자는 RBAC, 감사 로그, 승인 게이트, 중앙 관리로 통제한다.
 
-여기까지 자동화 섹션이다. 다음 섹션에서는 만든 결과물을 팀이 실제로 쓸 수 있게
-내보내는 Sites를 다룬다.
-
-## 이해도 점검
-
-<Quiz section="06-automation" client:load />
+다음 챕터에서는 상황이 바뀔 때마다 후속 조치를 챙겨야 하는 업무를 dot에 맡기는 방법을 다룬다.

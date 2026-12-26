@@ -14,16 +14,16 @@ estimated_minutes: 35
 references:
   - title: "Using skills (OpenAI Academy)"
     url: "https://openai.com/academy/skills/"
-    accessed: "2026-08-04"
+    accessed: "2026-10-05"
   - title: "Workspace agents (OpenAI Academy)"
     url: "https://openai.com/academy/workspace-agents/"
-    accessed: "2026-08-04"
+    accessed: "2026-10-05"
   - title: "ChatGPT Work 제품 페이지"
     url: "https://openai.com/chatgpt-work/"
-    accessed: "2026-08-04"
+    accessed: "2026-10-05"
   - title: "Get started with ChatGPT Work"
     url: "https://learn.chatgpt.com/docs/get-started-with-work"
-    accessed: "2026-08-04"
+    accessed: "2026-12-26"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -78,7 +78,7 @@ Academy의 스킬 문서는 직무마다 세 종류의 스킬을 제시한다. *
 | 영업 | `discovery-to-next-steps` 디스커버리 콜 노트를 페인포인트·검증 요약·다음 단계로 | `sf-opportunity-health-check` Salesforce 기회 필드와 최근 활동을 검토해 딜 리스크 표시 | `outbound-email-personalization-style` 팀이 선호하는 구조·톤·길이로 아웃바운드 메일 |
 | 재무 | `monthly-close-narrative` 월 결산 리드아웃에 차이 원인·리스크·필요한 결정 | `budget-vs-actuals-explainer` 연결된 시트나 재무 시스템에서 예산과 실적을 가져와 평문으로 설명 | `finance-memo-standard` 가정·방법·결과·민감도가 있는 일관된 재무 메모 형식 |
 | 운영 | `ops-playbook-writer` 운영 프로세스를 단계·인수인계·SLA·예외 처리가 있는 SOP로 | `ops-report-from-sheets` 연결된 스프레드시트에서 운영 KPI를 가져와 주간 리포트 | `ops-update-template` 변경·영향·조치·담당자를 담은 일관된 업데이트 형식 |
-| 고객성공 | `qbr-storyline-builder` 성과·도입·전달 가치·리스크·갱신 계획으로 QBR 개요 | `account-brief-from-systems` CRM·콜·사용량 소스에서 계정 컨텍스트를 모아 브리핑과 우선순위 | `customer-comms-tone-guide` 명확하고 직접적이며 전문적인 톤의 표준 섹션 |
+| 고객성공 | `qbr-storyline-builder` 성과·도입·전달 가치·리스크·갱신 계획으로 QBR 개요 | `account-brief-from-systems` CRM·콜·사용량 소스에서 계정 문맥을 모아 브리핑과 우선순위 | `customer-comms-tone-guide` 명확하고 직접적이며 전문적인 톤의 표준 섹션 |
 | HR | `interview-kit-builder` 직무 범위에서 스코어카드·인터뷰 질문·평가 루브릭 | `job-post-from-requisition` Workday 같은 시스템에서 직무 정보를 가져와 공고와 아웃리치 문구 | `people-comms-style` 표준 톤과 포용적·컴플라이언스 친화적 표현의 HR 공지 |
 
 Academy 문서의 설계 팁 하나를 함께 기억할 값어치가 있다. **스킬은 하나의 거대한
@@ -130,7 +130,7 @@ Academy 문서의 설계 팁 하나를 함께 기억할 값어치가 있다. **�
 ```text
 [고객사명] 의 QBR 스토리라인을 만들어 주세요.
 성과, 도입 현황, 전달한 가치, 리스크, 갱신 계획 순서로 구성해 주세요.
-@Salesforce 와 @Gong 에서 계정 컨텍스트를 가져오고,
+@Salesforce 와 @Gong 에서 계정 문맥을 가져오고,
 근거가 약한 주장과 접근하지 못한 자료는 그대로 표시해 주세요.
 ```
 
@@ -178,7 +178,7 @@ ChatGPT Work 제품 페이지에는 여러 조직의 사용 사례가 실려 있
 
 두 사례에서 공통으로 보이는 구조가 있다.
 
-- **여러 시스템에 흩어진 컨텍스트를 한 워크플로가 가로지른다.** Zapier 사례는 HubSpot,
+- **여러 시스템에 흩어진 문맥을 한 워크플로가 가로지른다.** Zapier 사례는 HubSpot,
   Gong, 이메일 접점을, NVIDIA 사례는 계정 목록·등록·피드백을 한 흐름에 넣었다.
 - **결과물이 정기 산출물로 굳는다.** 주간 임원 대시보드, 주 2회 실행되는 프로세스처럼
   일회성 분석이 아니라 반복되는 형태다.
@@ -206,7 +206,7 @@ ChatGPT Work 제품 페이지에는 여러 조직의 사용 사례가 실려 있
 ## 정리
 
 - 직무 시나리오는 다섯 패턴(브리핑, 트리아지와 라우팅, 분석과 권고, 콘텐츠 생성, 계획과
-  조율) 위에 컨텍스트·표준·주기를 얹어 조립한다.
+  조율) 위에 문맥·표준·주기를 얹어 조립한다.
 - 스킬은 반복 프로세스형, 도구 기반형, 관례·표준형 세 종류로 나뉘고, 큰 하나보다 작은
   블록 여러 개가 잘 작동한다.
 - 프롬프트에는 결과물, 자료, 형식, 그리고 발송·게시 전 승인 지점을 함께 넣는다.

@@ -22,10 +22,10 @@ references:
     accessed: "2026-10-23"
   - title: "Local computer access with Work Cloud"
     url: "https://learn.chatgpt.com/docs/enterprise/cloud-local-access"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
   - title: "What's new"
     url: "https://learn.chatgpt.com/docs/whats-new"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -42,14 +42,14 @@ import ConceptCard from '../../../components/learning/ConceptCard.astro';
 
 ## 어디서 시작하나
 
-ChatGPT Work는 세 곳에서 쓸 수 있다. 각각 시작 절차가 조금씩 다르다.
+[공식 시작 안내](https://learn.chatgpt.com/docs/get-started-with-work)에서는 데스크톱 앱·웹·모바일에서 작업을 시작할 수 있다고 설명한다. 각각 시작 절차가 조금씩 다르다.
 
 **데스크톱 앱(macOS·Windows)** 이 가장 기능이 많다. 공식 문서의 순서는 이렇다.
 
 1. `chatgpt.com/download` 에서 macOS 또는 Windows용 ChatGPT 데스크톱 앱을 설치한다.
 2. 앱을 열고 ChatGPT 계정으로 로그인한다.
 3. **작업 위치를 고른다.** 대화를 시작하거나, 프로젝트를 만들거나, 폴더를 연다. ChatGPT는
-   내가 고른 위치의 파일과 컨텍스트를 쓸 수 있다.
+   내가 고른 위치의 파일과 문맥을 쓸 수 있다.
 4. **첫 메시지를 보낸다.** ChatGPT에서 자료를 붙이고 원하는 결과물을 설명한다.
 
 **웹**에서는 `chatgpt.com`에 로그인한다. 한 번만 할 일은 새 대화에서 시작하고, 같은 자료를 여러 번
@@ -96,6 +96,16 @@ Plus, Pro, Business에는 순차 적용되고 Enterprise에서는 관리자가 �
 진행 중인 턴 도중에 로컬 실행을 클라우드 실행으로 옮기지는 못한다. Enterprise에서는 출시 시
 Local/Cloud 전환기와 기본값이 유지되므로 토글 모양만 보고 동기화 여부를 판단하지 않는다.
 관리자는 Work Cloud 접근·로컬 접근·실행 정책을 각각 확인해야 한다.
+
+이렇게 기기를 바꿔 작업을 이어 가는 기능은 [DevDay 2026](https://learn.chatgpt.com/docs/whats-new/devday-2026)에서 **Work Sync(작업 동기화)**로
+소개됐다. 관리자가 Work의 로컬 접근을 끄면 진행 중인 해당 턴이 중단된다. dot의 로컬 접근은
+따로 관리하며, 이미 승인된 dot 작업이 같은 시점에 중단된다고 가정하지 않는다.
+
+```text
+이 작업을 휴대폰에서 이어 검토하려 합니다.
+현재 대화가 동기화되는 새 작업인지, 어느 단계에 연결된 컴퓨터가 필요한지 확인해 주세요.
+접근할 수 없는 로컬 자료는 추측하지 말고 필요한 자료 목록으로 남겨 주세요.
+```
 
 고르는 기준은 단순하다.
 
@@ -145,7 +155,7 @@ Work의 진짜 이점은 작업 하나를 빨리 끝내는 데 있지 않고, **
   light="/images/official/app/multitask-light.webp"
   dark="/images/official/app/multitask-dark.webp"
   alt="ChatGPT 데스크톱 앱 사이드바의 여러 프로젝트와 본문의 대화 목록"
-  caption="프로젝트별로 대화를 모아 두면 긴 작업을 걸어 둔 채 다른 일로 옮겨 갈 수 있다"
+  caption="문서 캡처 시점의 참고 화면. 프로젝트별로 대화를 모아 두면 긴 작업을 걸어 둔 채 다른 일로 옮겨 갈 수 있다"
   source="https://learn.chatgpt.com/docs/projects"
 />
 

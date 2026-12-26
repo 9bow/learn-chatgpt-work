@@ -14,16 +14,19 @@ estimated_minutes: 30
 references:
   - title: "Subagents"
     url: "https://learn.chatgpt.com/docs/agent-configuration/subagents"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
   - title: "Projects and chats"
     url: "https://learn.chatgpt.com/docs/projects"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
   - title: "Long-running work"
     url: "https://learn.chatgpt.com/docs/long-running-work"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
   - title: "What's new"
     url: "https://learn.chatgpt.com/docs/whats-new"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
+  - title: "Models"
+    url: "https://learn.chatgpt.com/docs/models"
+    accessed: "2026-12-26"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -73,11 +76,11 @@ ChatGPT의 호스팅 환경에서 돌아가고, 대화에 그 활동과 결과�
 
 ### 왜 도움이 되는가: 잡음을 본 대화에서 치운다
 
-공식 문서는 컨텍스트 창이 커도 모델에 한계가 있다고 전제한 뒤 두 가지 실패 양상을 이름
+공식 문서는 문맥 창이 커도 모델에 한계가 있다고 전제한 뒤 두 가지 실패 양상을 이름
 붙여 설명한다.
 
-- **컨텍스트 오염(context pollution)**: 쓸모 있는 정보가 잡음 섞인 중간 산출물 아래 묻힌다.
-- **컨텍스트 부식(context rot)**: 덜 관련된 세부 내용으로 대화가 차면서 성능이 떨어진다.
+- **문맥 오염(context pollution)**: 쓸모 있는 정보가 잡음 섞인 중간 산출물 아래 묻힌다.
+- **문맥 부식(context rot)**: 덜 관련된 세부 내용으로 대화가 차면서 성능이 떨어진다.
 
 서브에이전트는 잡음을 본 스레드 밖으로 옮겨서 이를 완화한다. 문서가 제시하는 구조는 세 줄로
 요약된다. 본 에이전트는 요구사항·결정·최종 산출물에 집중하고, 탐색·확인·분석 같은 일은
@@ -114,14 +117,14 @@ ChatGPT의 호스팅 환경에서 돌아가고, 대화에 그 활동과 결과�
   light="/images/official/app/multitask-light.webp"
   dark="/images/official/app/multitask-dark.webp"
   alt="ChatGPT 데스크톱 앱에서 여러 대화가 동시에 진행되는 화면. 사이드바에 프로젝트 목록이, 본 화면에 대화들이 보인다"
-  caption="사이드바의 여러 대화는 서로 독립된 작업이다. 서브에이전트는 이와 달리 하나의 대화 안에서 갈라져 결과를 다시 합친다"
+  caption="문서 캡처 시점의 참고 화면. 사이드바의 여러 대화는 서로 독립된 작업이다. 서브에이전트는 이와 달리 하나의 대화 안에서 갈라져 결과를 다시 합친다"
   source="https://learn.chatgpt.com/docs/projects"
 />
 
 이 화면은 작업을 **대화 단위로** 나눈 모습이다. 병렬로 일하는 방법이 두 가지라는 점을
 구분해 두면 좋다.
 
-- **대화를 여러 개 연다**: 각 대화가 자기 컨텍스트와 결과를 갖는다. 결과를 합치는 것은
+- **대화를 여러 개 연다**: 각 대화가 자기 문맥과 결과를 갖는다. 결과를 합치는 것은
   사람이 한다.
 - **서브에이전트를 쓴다**: 하나의 대화 안에서 갈라지고, 합치는 것은 ChatGPT가 한다.
 
@@ -202,6 +205,9 @@ ChatGPT에게 직접 요청해 멈추거나 조종할 수 있다.
 ```
 
 <ConceptCard title="커스텀 에이전트(custom agents)는 어디까지 알면 되나">
+모델별 추론 수준에도 차이가 있다. GPT-6 Luna로 범위가 분명한 자료 분류를 맡길 때는
+High부터 시험한다. Luna는 Max까지 지원하고 Ultra는 지원하지 않는다.
+
 로컬 Codex 클라이언트에서는 작업 종류마다 다른 모델 설정과 지시를 갖는 커스텀 에이전트를
 직접 정의할 수 있다. 기본 제공되는 에이전트는 범용 `default`, 실행 중심 `worker`, 읽기 중심
 탐색용 `explorer` 세 가지다.
@@ -219,14 +225,14 @@ ChatGPT에게 직접 요청해 멈추거나 조종할 수 있다.
 ## 정리
 
 - 서브에이전트 워크플로는 독립적인 일을 병렬로 처리하고 결과를 하나의 응답으로 합친다.
-- 본 대화에는 원문 대신 요약이 올라온다. 덕분에 컨텍스트 오염과 부식을 줄인다.
+- 본 대화에는 원문 대신 요약이 올라온다. 덕분에 문맥 오염과 부식을 줄인다.
 - 읽기 중심 작업(탐색·확인·분류·요약)에 쓴다. 쓰기 중심 병렬은 충돌 위험이 크다.
 - 대부분의 지능 수준에서는 위임을 명시적으로 요청해야 한다.
 - 좋은 위임 프롬프트에는 분할 기준, 대기 여부, 반환 형식이 들어간다.
 - 단일 에이전트보다 토큰을 더 쓴다. 시간이 아까운 일에 쓴다.
 
 여기까지가 에이전트와 함께 일하는 방식이다. 다음 섹션에서는 그 모든 것의 입력이 되는
-프롬프트와 컨텍스트를 정면으로 다룬다.
+프롬프트와 문맥을 정면으로 다룬다.
 
 ## 이해도 점검
 

@@ -7,7 +7,7 @@ learning_objectives:
   - "이미지 입력과 이미지 생성을 목적에 따라 구분해 쓸 수 있다"
   - "목적·주체·배경·제약이 담긴 이미지 프롬프트를 쓸 수 있다"
   - "Focused view와 Canvas view로 생성 결과를 지목해 수정할 수 있다"
-  - "macOS·Windows에서 Appshot으로 지금 보고 있는 창을 컨텍스트로 전달할 수 있다"
+  - "macOS·Windows에서 Appshot으로 지금 보고 있는 창을 문맥으로 전달할 수 있다"
 prerequisites:
   - "2-2-working-with-files"
 estimated_minutes: 30
@@ -20,10 +20,10 @@ references:
     accessed: "2026-10-23"
   - title: "Appshots"
     url: "https://learn.chatgpt.com/docs/appshots"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
   - title: "What's new"
     url: "https://learn.chatgpt.com/docs/whats-new"
-    accessed: "2026-10-23"
+    accessed: "2026-12-26"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -177,7 +177,9 @@ Appshot이 담는 것은 두 가지다. **보이는 창의 이미지**, 그리�
 대화에 추가된다. 연속으로 찍은 Appshot은 같은 대화로 들어간다. 앱 설정의 **Appshot destination**에서
 **Current chat**, **New chat**, **Automatic**을 고를 수 있다. macOS에서 떠 있는 펫 컨트롤이
 열리고 메인 창이 백그라운드이면 Automatic은 그 컨트롤의 새 대화로 보낸다. Windows에서는
-메인 앱에서 열린다. macOS 펫으로 보내기 전에는 메인 앱에서 Appshots 권한을 먼저 설정한다.
+메인 앱에서 열린다. macOS에서 **Mini**를 펫으로 골라도 같은 방식이 적용된다.
+펫으로 보내기 전에는 메인 앱에서 Appshots 권한을 먼저 설정한다. 펫은 데스크톱 화면에서
+대화 상태를 확인하는 기능이며, 6-5에서 지속적인 업무를 맡길 dot과는 다르다.
 
 권한과 한계도 알아 둘 필요가 있다. macOS에서 화면 이미지를 얻으려면 **화면 및 시스템
 오디오 녹화** 권한이, 창의 텍스트를 읽으려면 **손쉬운 사용(Accessibility)** 권한이

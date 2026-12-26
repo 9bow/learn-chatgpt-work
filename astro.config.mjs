@@ -53,7 +53,7 @@ export default defineConfig({
           items: [{ autogenerate: { directory: '03-working-with-agent' } }],
         },
         {
-          label: '04. 프롬프팅과 컨텍스트',
+          label: '04. 프롬프팅과 문맥',
           items: [{ autogenerate: { directory: '04-prompting-context' } }],
         },
         {

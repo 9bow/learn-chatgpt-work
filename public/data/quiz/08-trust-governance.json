@@ -93,7 +93,7 @@
       "대화가 보이면 모든 로컬 행동의 감사 기록도 완전하다"
     ],
     "answer": 2,
-    "explanation": "8-2 챕터. Work Cloud의 로컬 접근은 conversation_message·codex_log와 별도 로컬 OTel 이벤트를 사용한다. 실제 행동과 내보낸 기록을 대조해 범위를 시험한다."
+    "explanation": "8-2. Work Cloud의 로컬 접근은 conversation_message, codex_log와 별도 로컬 OTel 이벤트를 대조한다. 관리자 FAQ에서 안내하는 Compliance Logs Platform의 보존 기간은 30일이다. 더 오래 보존해야 한다면 승인된 시스템으로 내보내고 보존 정책을 적용한다."
   },
   {
     "id": "q9",
