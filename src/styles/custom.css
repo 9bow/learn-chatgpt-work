@@ -12,23 +12,32 @@
 }
 
 /* Splash hero: 한국어 타이틀 overflow/줄바꿈 방지 */
-/* 이미지가 없는 Hero는 Starlight의 빈 이미지 열을 만들지 않는다. */
-@media (min-width: 50rem) {
-  .hero:not(:has(> img, > .hero-html)) { grid-template-columns: minmax(0, 1fr); }
-  .hero:not(:has(> img, > .hero-html)) .copy > * { max-width: none; }
+/* Size the copy against its own column, including layouts with artwork. */
+.hero:not(:has(> img, > .hero-html)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.hero .copy {
+  container-type: inline-size;
+  width: 100%;
+}
+
+.hero h1,
+.hero .tagline {
+  max-width: 100%;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 6vw, 4.5rem);
+  font-size: clamp(2rem, 6.25cqi, 4.5rem);
   line-height: 1.1;
-  word-break: keep-all;
-  overflow-wrap: break-word;
 }
+
 .hero .tagline {
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-size: clamp(1rem, 1.8cqi, 1.25rem);
   line-height: 1.6;
-  word-break: keep-all;
-  overflow-wrap: break-word;
 }
 .hero {
   padding-block: 2rem;
@@ -36,14 +45,6 @@
 @media (min-width: 50rem) {
   .hero {
     padding-block: 3rem;
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  /* Starlight의 splash copy 컬럼을 전체 폭으로 확장한다.
-     넓은 화면에서 한국어 제목과 소개 문장이 불필요하게 줄바꿈되지 않는다. */
-  .hero .copy {
-    width: 100%;
-    max-width: none;
   }
 }
 
