@@ -19,9 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v5
-        with:
-          version: 10
+      - name: Install pnpm
+        run: |
+          npm install --global --prefix "$RUNNER_TEMP/pnpm" --ignore-scripts --no-audit --no-fund pnpm@10.34.10
+          echo "$RUNNER_TEMP/pnpm/bin" >> "$GITHUB_PATH"
       - uses: actions/setup-node@v7
         with:
           node-version: 22
