@@ -14,13 +14,13 @@ estimated_minutes: 35
 references:
   - title: "Personalize ChatGPT"
     url: "https://learn.chatgpt.com/docs/personalize"
-    accessed: "2026-12-26"
+    accessed: "2026-12-31"
   - title: "Memories"
     url: "https://learn.chatgpt.com/docs/customization/memories"
     accessed: "2026-12-26"
   - title: "Computer History"
     url: "https://learn.chatgpt.com/docs/customization/computer-history"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -135,6 +135,10 @@ macOS 메뉴 막대의 ChatGPT 아이콘과 **Settings > Computer history > Hist
 남는다. 이 파일은 Computer History가 암호화하지 않으며 같은 macOS 사용자로 실행되는 다른
 프로그램이 접근할 수 있을 수 있다. Mac 계정을 보호하고, 포함하지 말아야 할 출처는 처음부터
 제외한다.
+
+공식 문서는 Computer History가 **프롬프트 인젝션 위험을 높인다**고 밝힌다. 악의적인 지시가 적힌
+웹사이트를 열어 두면 그 내용이 기록에 들어가고 ChatGPT가 지시로 따를 수 있다. 믿을 수 없는
+사이트를 많이 여는 조사 작업에서는 수집을 멈추거나, 업무용 앱만 허용 목록에 둔다.
 
 수집을 일시정지해도 이전 이벤트를 요약하던 작업은 끝날 때까지 이어질 수 있다. 수집 중단과
 이미 생성된 기록 삭제는 별개다. Computer History는 활동을 요약하고 메모리를 만들 때 토큰을 쓴다.
