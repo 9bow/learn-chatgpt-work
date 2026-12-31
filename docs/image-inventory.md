@@ -48,10 +48,10 @@ light/dark 쌍 존재. `alt`는 공식 문서의 원문 alt를 번역해 사용�
 
 | 파일 | 공식 alt | 추천 챕터 | 출처 URL |
 |---|---|---|---|
-| `app/work-create-presentation.webp` | A presentation created in ChatGPT Work | 1-3, 2-1 | https://learn.chatgpt.com/docs/get-started-with-work |
-| `app/work-comparison-spreadsheet.webp` | A comparison spreadsheet created in ChatGPT Work | 1-3, 2-1 | https://learn.chatgpt.com/docs/get-started-with-work |
-| `app/work-recurring-update.webp` | A recurring update scheduled in ChatGPT Work | 1-3, 6-3 | https://learn.chatgpt.com/docs/get-started-with-work |
-| `app/work-plugins.webp` | The plugins library in ChatGPT Work | 1-3, 5-1 | https://learn.chatgpt.com/docs/get-started-with-work |
+| `app/work-create-presentation.webp` | A presentation created in ChatGPT Work | 1-3, 2-1 | https://learn.chatgpt.com/docs/use-chatgpt-for-work |
+| `app/work-comparison-spreadsheet.webp` | A comparison spreadsheet created in ChatGPT Work | 1-3, 2-1 | https://learn.chatgpt.com/docs/use-chatgpt-for-work |
+| `app/work-recurring-update.webp` | A recurring update scheduled in ChatGPT Work | 1-3, 6-3 | https://learn.chatgpt.com/docs/use-chatgpt-for-work |
+| `app/work-plugins.webp` | The plugins library in ChatGPT Work | 1-3, 5-1 | https://learn.chatgpt.com/docs/use-chatgpt-for-work |
 
 ## B. 공식 발표 페이지 이미지 (openai.com)
 

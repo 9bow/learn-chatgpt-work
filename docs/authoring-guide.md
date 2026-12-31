@@ -54,8 +54,8 @@
      문서 URL이 `automations`인 것은 과거 명칭 때문이다.
 5. **영문 용어는 괄호 병기.** 예: 계획 모드가 아니라 **Plan 모드**, 스킬(skills),
    플러그인(plugins), 커넥터(connectors), 서브에이전트(subagents), 예약 작업(scheduled tasks).
-   자동 번역식 오역을 피한다(예: `Work locally`를 "지역적으로 일하기"로 쓰지 말 것 →
-   "로컬에서 실행(Work locally)").
+   자동 번역식 오역을 피한다(예: `Allow local computer access`를 "지역 컴퓨터 접근"으로 쓰지 말 것 →
+   "로컬 컴퓨터 접근 허용(Allow local computer access)").
 
 ## 3. frontmatter 스키마
 
@@ -73,7 +73,7 @@ prerequisites:
 estimated_minutes: 30            # 25~40
 references:
   - title: "Get started with ChatGPT Work"
-    url: "https://learn.chatgpt.com/docs/get-started-with-work"
+    url: "https://learn.chatgpt.com/docs/use-chatgpt-for-work"
     accessed: "2026-08-04"
 ---
 ```
@@ -86,8 +86,7 @@ references:
 
 아래 도메인/경로만 쓴다. 없는 페이지를 상상해서 URL을 만들지 않는다.
 
-- `https://learn.chatgpt.com/docs/<path>` — 확인된 path: `quickstart`, `use-chatgpt`,
-  `get-started-with-work`, `prompting`, `personalize`, `skills-and-plugins`, `permission-modes`,
+- `https://learn.chatgpt.com/docs/<path>` — 확인된 path: `quickstart`, `get-started-with-chatgpt`, `prompting`, `personalize`, `skills-and-plugins`, `permission-modes`,
   `models`, `pricing`, `glossary`, `whats-new`, `app`, `web`, `projects`, `sites`,
   `visualizations`, `automations`, `long-running-work`, `notifications`, `browser`,
   `computer-use`, `features/voice`, `plugins`, `web-search`, `image-generation`, `image-inputs`,
@@ -101,7 +100,8 @@ references:
   `sites/managing-a-site`, `enterprise/cloud-local-access`, `enterprise/agent-security`,
   `enterprise/shared-connections`, `enterprise/teams`, `enterprise/compliance-api`,
   `dots/controls`, `space/agents`, `space/collaboration`, `enterprise/sites`,
-  `whats-new/devday-2026`, `whats-new/chat-and-work`, `features/skydive`, `use-chatgpt-for-work`
+  `whats-new/devday-2026`, `whats-new/chat-and-work`, `features/skydive`, `use-chatgpt-for-work`,
+  `whats-new/gpt-63-astra`, `linux/linux-app`, `dots/meetings`, `sites/usage-and-cost`
 - `https://openai.com/chatgpt-work/`
 - `https://openai.com/business/`, `https://openai.com/business/pricing`,
   `https://openai.com/business/apps/`, `https://openai.com/business/workspace-agents/`
