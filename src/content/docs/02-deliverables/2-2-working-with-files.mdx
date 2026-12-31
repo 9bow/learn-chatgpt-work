@@ -13,16 +13,16 @@ estimated_minutes: 30
 references:
   - title: "Work with files"
     url: "https://learn.chatgpt.com/docs/artifacts-viewer"
-    accessed: "2026-10-05"
+    accessed: "2026-12-31"
   - title: "Working with files in ChatGPT (OpenAI Academy)"
     url: "https://openai.com/academy/working-with-files/"
     accessed: "2026-10-05"
   - title: "Image inputs"
     url: "https://learn.chatgpt.com/docs/image-inputs"
-    accessed: "2026-10-05"
-  - title: "Use ChatGPT"
-    url: "https://learn.chatgpt.com/docs/use-chatgpt"
-    accessed: "2026-10-05"
+    accessed: "2026-12-31"
+  - title: "Get started with ChatGPT"
+    url: "https://learn.chatgpt.com/docs/get-started-with-chatgpt"
+    accessed: "2026-12-31"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -56,6 +56,11 @@ CSV, XLSX, PDF, DOCX, JPEG, PNG, TXT 등이다. 공식 문서는 종류를 이�
 
 ## 파일을 붙이는 세 가지 경로
 
+1. **도구 메뉴에서 추가한다.** 입력창의 도구 메뉴를 열어 사진이나 파일을 고른다.
+2. **끌어다 놓는다.** 파일을 입력창으로 끌어온다. 데스크톱 앱에서 이미지는 Shift를 누른 채 놓는다.
+3. **연결된 도구에서 참조한다.** 플러그인을 연결한 뒤 `@Google Drive`처럼 지목하고 원본 문서의
+   이름이나 폴더를 알려 준다. 내려받아 다시 올리지 않아도 된다.
+
 <DocImage
   light="/images/generated/deliverable-review.webp"
   alt="자료에서 초안을 만들고 사람의 검토를 거쳐 결과물을 다듬는 흐름"
@@ -72,6 +77,14 @@ CSV, XLSX, PDF, DOCX, JPEG, PNG, TXT 등이다. 공식 문서는 종류를 이�
 중요한 원칙이 하나 있다. **이미지만으로 작업을 전달하지 말 것.** 무엇을 살펴봐야 하고
 어떤 결과를 원하는지 말로 함께 적어야 한다. 데스크톱 앱에서는 Shift를 누른 채 이미지를
 입력창에 끌어다 놓는다.
+
+### 녹음과 영상
+
+2026년 12월 11일 공개된 [GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra)는
+음성과 영상을 직접 분석한다. 말투의 변화나 두 사람이 동시에 말하는 구간처럼 녹취록에 남지 않는
+단서를 찾고, 영상에서는 장면과 소리가 맞는지 볼 수 있다. 회의 녹음을 다룰 때는 참석자의 동의와
+사내 녹음 규정을 먼저 확인하고, 인용할 발언은 해당 시각을 함께 받아 직접 들어 본다. 긴 파일은
+사용량이 크므로 필요한 구간을 잘라 시작한다.
 
 ## 파일 활용의 네 가지 패턴
 
@@ -108,11 +121,12 @@ Academy 문서의 예시 요청도 같은 네 패턴에 대응한다. "이 리�
 웹에서는 생성된 파일을 열거나 내려받아 해당 뷰어에서 확인한다. 수정을 요청할 때는 어느
 페이지, 슬라이드, 시트, 표, 문단인지 이름을 붙이고 무엇을 그대로 둘지 적는다.
 
-<DocImage
-  light="/images/generated/deliverable-review.webp"
-  alt="자료에서 초안을 만들고 사람의 검토를 거쳐 결과물을 다듬는 흐름"
-  caption="AI 생성 교육용 도해. 정확한 기능 조건과 세부 절차는 이 챕터의 본문 및 공식 참고 자료를 함께 확인한다"
-/>
+파일을 연 뒤에는 다음 순서로 확인하면 빠뜨리는 것이 줄어든다.
+
+- [ ] 원본과 결과의 행 수, 열 수, 합계가 맞는가
+- [ ] 요약 탭뿐 아니라 모든 탭, 슬라이드, 페이지를 열어 보았는가
+- [ ] 수치, 이름, 날짜가 원문과 같은가
+- [ ] 근거를 찾지 못한 항목이 빈칸이나 추정치로 숨어 있지 않은가
 
 ## 해보기
 
