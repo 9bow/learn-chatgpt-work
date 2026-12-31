@@ -101,8 +101,9 @@ references:
   `enterprise/shared-connections`, `enterprise/teams`, `enterprise/compliance-api`,
   `dots/controls`, `space/agents`, `space/collaboration`, `enterprise/sites`,
   `whats-new/devday-2026`, `whats-new/chat-and-work`, `features/skydive`, `use-chatgpt-for-work`,
-  `whats-new/gpt-63-astra`, `linux/linux-app`, `dots/meetings`, `sites/usage-and-cost`
+  `whats-new/gpt-63-astra`, `linux/linux-app`, `dots/meetings`, `sites/usage-and-cost`, `enterprise/dots-security`
 - `https://openai.com/chatgpt-work/`
+- `https://openai.com/policies/chatgpt-sites-terms/`
 - `https://openai.com/business/`, `https://openai.com/business/pricing`,
   `https://openai.com/business/apps/`, `https://openai.com/business/workspace-agents/`
 - `https://openai.com/academy/<topic>/` — 확인된 topic: `getting-started`,
