@@ -23,7 +23,7 @@ references:
     accessed: "2026-12-26"
   - title: "Sites"
     url: "https://learn.chatgpt.com/docs/sites"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
   - title: "Memories"
     url: "https://learn.chatgpt.com/docs/customization/memories"
     accessed: "2026-12-26"
@@ -45,11 +45,15 @@ import ConceptCard from '../../../components/learning/ConceptCard.astro';
 
 ## 무엇을 쓸지 고르는 흐름
 
-<DocImage
-  light="/images/generated/adoption-loop.webp"
-  alt="실제 업무부터 표준화·자동화·검증으로 이어지는 도입 순환"
-  caption="AI 생성 교육용 도해. 정확한 기능 조건과 세부 절차는 이 챕터의 본문 및 공식 참고 자료를 함께 확인한다"
-/>
+| 상황 | 고를 것 |
+|---|---|
+| 한 번 묻고 끝난다 | 일반 대화 |
+| 며칠 이상 계속되거나 같은 자료를 다시 쓴다 | 프로젝트 |
+| 정해진 시간에 되풀이된다 | 예약 작업 |
+| 여러 사람이 같은 페이지를 다시 연다 | Sites |
+
+둘 이상에 해당하면 함께 쓴다. 이사 준비라면 프로젝트에 자료를 모으고, 매주 점검은 예약 작업에
+맡기고, 가족이 볼 현황만 Sites로 만든다.
 
 프로젝트에 대해 공식 문서가 정한 기준은 명확하다. **일이 시간에 걸쳐 계속되거나 같은
 문맥에 의존할 때** 관련 대화·파일·지침을 한 프로젝트에 모은다. 이 기준은 업무와
@@ -71,7 +75,7 @@ import ConceptCard from '../../../components/learning/ConceptCard.astro';
   light="/images/official/app/work-recurring-update.webp"
   alt="ChatGPT Work에서 정기 업데이트를 예약한 화면"
   caption="문서 캡처 시점의 참고 화면. 업무용 정기 업데이트와 개인 리마인더는 같은 기능을 쓴다. 주기와 결과물 형식만 다르다"
-  source="https://learn.chatgpt.com/docs/get-started-with-work"
+  source="https://learn.chatgpt.com/docs/use-chatgpt-for-work"
 />
 
 ## 파일을 쓰는 일상 작업
@@ -99,8 +103,8 @@ import ConceptCard from '../../../components/learning/ConceptCard.astro';
 
 다만 세 가지를 기억한다.
 
-- Sites는 퍼블릭 베타이고, 가용성은 플랜·지역·워크스페이스 설정에 따라 다르다. 베타
-  기간에는 플랜별 사용량 한도가 적용된다.
+- Sites는 Plus, Pro, Business, Enterprise에서 쓴다. 호스팅은 2027년 1월 31일까지 무료이고,
+  2월 1일부터 월 제공량 초과분에 과금할 계획이다. 계산 방법은 7-2에 있다.
 - 새 사이트는 접근을 바꾸기 전까지 **소유자와 워크스페이스 관리자에게만** 열려 있다.
   가족이나 친구에게 보여 주려면 공유 범위를 의도적으로 넓혀야 하고, 공개 게시가
   허용돼 있는지도 확인해야 한다.
@@ -110,7 +114,9 @@ import ConceptCard from '../../../components/learning/ConceptCard.astro';
 
 개인정보를 수집하거나 처리하는 페이지라면 관련 개인정보·데이터 보호 법령을 준수해야
 한다. 그리고 문서에 명시된 금지 용도가 있다. **보호 대상 건강정보나 결제카드 데이터
-처리, 13세 미만(또는 해당 지역의 디지털 동의 연령 미만) 대상**은 Sites로 하지 않는다.
+처리**는 Sites로 하지 않는다. **13세 미만(또는 해당 지역의 디지털 동의 연령 미만) 대상**
+사이트는 도움말이 금지하고, 제품 문서는 비공개·개인·비상업 용도로만 남겨 둔다. 두 안내가
+엇갈리는 동안에는 만들지 않는 편이 안전하다.
 제3자 처리업체를 통한 상품·서비스 결제는 현재 조건에 따라 허용되지만 카드 데이터는 해당
 업체만 처리해야 한다. 그 밖의 금융 거래는 금지된다. 가족 행사 페이지에 참석자 연락처나 아이들의 정보를 모으는 폼을 넣는 일은
 특히 신중해야 한다.

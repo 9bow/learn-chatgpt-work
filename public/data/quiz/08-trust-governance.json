@@ -21,7 +21,7 @@
       "자동 검토를 고르면 샌드박스가 사라진다"
     ],
     "answer": 1,
-    "explanation": "8-1 챕터. Ask for approval은 일반적인 권장 출발점이지만 사용 가능 여부는 관리형 요구사항도 따른다."
+    "explanation": "8-1 챕터. 데스크톱 앱의 Codex는 승인 설정이나 워크스페이스 정책이 없으면 Approve for me로 시작한다. 모드가 보인다고 적용된 것은 아니며 관리형 요구사항은 Ask for approval도 제한할 수 있다."
   },
   {
     "id": "q3",

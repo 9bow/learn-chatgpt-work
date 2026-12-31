@@ -14,19 +14,19 @@ estimated_minutes: 32
 references:
   - title: "Enterprise privacy at OpenAI"
     url: "https://openai.com/enterprise-privacy/"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
   - title: "ChatGPT Work admin FAQ"
     url: "https://learn.chatgpt.com/docs/enterprise/work-admin-faq"
-    accessed: "2026-12-26"
+    accessed: "2026-12-31"
   - title: "Governance"
     url: "https://learn.chatgpt.com/docs/enterprise/governance"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
   - title: "Plugin controls"
     url: "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors"
     accessed: "2026-10-23"
   - title: "Agent Security"
     url: "https://learn.chatgpt.com/docs/enterprise/agent-security"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -93,7 +93,8 @@ Enterprise 계열에서 OpenAI 직원의 접근은 **장애 해결, 사용자의
 
 관리자 FAQ는 접근 통제를 여러 층으로 설명한다. 비개발자가 알아 둘 만한 것은 다음이다.
 
-- **워크스페이스 역할**: 내장 역할은 Owner, Admin, Member이며 누가 워크스페이스를
+- **워크스페이스 역할**: 내장 역할은 Enterprise 기준 Owner, Admin, Member,
+  Analytics Viewer(분석 화면 열람용)이며 누가 워크스페이스를
   관리할지를 결정한다. 대상 Enterprise·Edu의 **커스텀 역할과 구성원 RBAC**는 기능 접근을
   통제하는 별도 층이다. Business에는 같은 커스텀 구성원 RBAC가 포함되지 않는다.
 - **그룹 멤버십**: SCIM 지원 플랜에서는 ID 공급자와 그룹을 동기화할 수 있다.
@@ -171,7 +172,8 @@ Sites와 관련해서는 7-1·7-2에서 다룬 대로 Enterprise 워크스페이
 
 Work Cloud의 브라우저·네트워크 접근 권한은 별도로 관리한다. 로컬 파일·네트워크 제한이
 Work의 클라우드 컨테이너나 dot의 클라우드 컴퓨터에 자동으로 그대로 적용되지는 않는다.
-정책 화면 전환과 Work·dot의 로컬 접근 허용도 서로 다른 롤아웃이다. 새 기능을 켜기 전에
+정책 화면 전환과 Work·dot의 로컬 접근 허용도 서로 다른 롤아웃이다. 클라우드 정책 중 하나라도
+`enforce_residency`를 켜 두었다면 Work와 dot 모두 로컬 컴퓨터 접근을 쓸 수 없다. 새 기능을 켜기 전에
 필요한 경계가 실제로 적용되는지 허용·차단 사례로 시험한다.
 </ConceptCard>
 
@@ -181,7 +183,8 @@ Work의 클라우드 컨테이너나 dot의 클라우드 컴퓨터에 자동으�
 |---|---|
 | Page에서 직접 초대 삭제 | 상위 Page나 Space 또는 팀을 통해 여전히 접근할 수 있는지 확인한다 |
 | Sites에 외부 방문자 초대 | 방문 권한과 편집 권한, 각 방문자 본인의 연결 계정 권한을 구분한다 |
-| Work Sync 사용 | Work Cloud가 작업을 조정하므로 로컬 파일을 써도 모든 처리가 기기 안에서 끝나지는 않는다 |
+| Work Cloud의 Allow local computer access 사용 | Work Cloud가 작업을 조정하므로 로컬 파일을 써도 모든 처리가 기기 안에서 끝나지는 않는다. 엄격한 무보존(zero data retention)이 필요한 조직은 켜지 않는다 |
+| 잠근 대화(Locked chats) 사용 | PIN은 화면과 목록에서 대화를 가릴 뿐이다. 관리자가 잠금을 풀거나 PIN을 재설정할 수는 없지만, 승인된 컴플라이언스 도구는 조직 정책에 따라 접근할 수 있다 |
 | dot에 로컬 작업 위임 | Work와 별도로 Use dots의 Allow local computer access를 확인한다 |
 
 ## 무엇이 기록되고 무엇이 기록되지 않나
@@ -200,7 +203,8 @@ Work의 클라우드 컨테이너나 dot의 클라우드 컴퓨터에 자동으�
 전용 Compliance API로 확인한다. 관리자 FAQ에 명시된 로그 플랫폼의 보존 기간은 30일이다.
 
 [현재 감사 기록 안내](https://learn.chatgpt.com/docs/enterprise/compliance-api)에 따라 로컬 실행의
-OpenTelemetry(OTel) 이벤트는 Compliance API 기록과 별도로 수집한다. 대화가
+OpenTelemetry(OTel) 이벤트는 Compliance API 기록과 별도로 수집한다. Work Cloud가 작업을
+조정하면 클라우드 쪽 이벤트는 기존 OTel 수집기에 도착하지 않으므로 Compliance API로 확인한다. 대화가
 보인다는 이유만으로 모든 파일 조작·명령·화면·승인·외부 행동을 감사할 수 있다고 단정하지
 않는다. 현재 API의 지원 이벤트·보존·삭제 조건을 확인하고, 대표 작업의 실제 행동과 내보낸
 기록을 대조한다. 더 긴 보존이 필요하면 승인된 감사 시스템으로 지속 수집한다.
@@ -257,7 +261,7 @@ OpenTelemetry(OTel) 이벤트는 Compliance API 기록과 별도로 수집한다
   옵트인은 예외다. 앱(플러그인)으로 접근한 데이터도 기본적으로 학습에 쓰이지 않는다.
 - 대화 열람 방식은 플랜에 따라 다르다. Enterprise 계열은 Compliance API를 통한 감사 로그,
   Business는 관리자의 직접 열람·내보내기·삭제가 가능하다.
-- 역할은 워크스페이스 관리 역할(Owner·Admin·Member)과 기능 접근용 RBAC가 별개 층이다.
+- 역할은 워크스페이스 관리 역할(Owner·Admin·Member·Analytics Viewer)과 기능 접근용 RBAC가 별개 층이다.
   ChatGPT Work는 연결된 시스템의 기존 권한을 우회하지 않는다.
 - 관리자는 ChatGPT Work 접근, 플러그인, 브라우저 사용, 네트워크 접근, 스킬, 워크스페이스
   에이전트, 크레딧 한도, 관리형 설정을 제어한다.
