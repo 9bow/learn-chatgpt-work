@@ -41,6 +41,7 @@ MCP는 수록된 **모델 컨텍스트 프로토콜(model context protocol)**의
 | Ultrafast | Ultrafast | 지원 모델의 출력 속도를 높이는 별도 설정. 추론 수준 Ultra와 구분한다 | [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) |
 
 2026-12-26에 terms.kr에서 별도 항목을 찾지 못한 제품 용어를 추가했다.
+`Local computer access with Work Cloud`와 `Locked chats`는 2026-12-31에 OpenAI 공식 문서만 보고 추가했으며 terms.kr은 확인하지 않았다.
 
 | 용어 | 권장 표기 | 이 사이트에서의 뜻 | 근거 |
 |---|---|---|---|
