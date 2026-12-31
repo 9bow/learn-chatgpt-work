@@ -41,7 +41,8 @@ MCP는 수록된 **모델 컨텍스트 프로토콜(model context protocol)**의
 | Ultrafast | Ultrafast | 지원 모델의 출력 속도를 높이는 별도 설정. 추론 수준 Ultra와 구분한다 | [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) |
 
 2026-12-26에 terms.kr에서 별도 항목을 찾지 못한 제품 용어를 추가했다.
-`Local computer access with Work Cloud`와 `Locked chats`는 2026-12-31에 OpenAI 공식 문서만 보고 추가했으며 terms.kr은 확인하지 않았다.
+`Local computer access with Work Cloud`와 `Locked chats`, `Agent Traces`는 2026-12-31에 terms.kr의
+263개 표제어·한국어 표기·동의어와 대조했고, 같은 항목이 없어 추가했다.
 
 | 용어 | 권장 표기 | 이 사이트에서의 뜻 | 근거 |
 |---|---|---|---|
@@ -52,6 +53,7 @@ MCP는 수록된 **모델 컨텍스트 프로토콜(model context protocol)**의
 | inherited access | 상속 접근 권한 | 상위 Page나 Space의 공유 설정에서 하위 문서로 적용되는 권한 | [공식 문서](https://learn.chatgpt.com/docs/space/collaboration) |
 | Local computer access with Work Cloud | 로컬 컴퓨터 접근(Allow local computer access) | 클라우드가 조정하는 작업이 연결된 내 컴퓨터의 파일·앱을 쓰는 기능 | [공식 문서](https://learn.chatgpt.com/docs/enterprise/cloud-local-access) |
 | Locked chats | 잠근 대화(Locked chats) | 계정 PIN으로 일반 기록과 검색에서 가린 대화 | [도움말](https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt) |
+| Agent Traces | Agent Traces | 클라우드에서 실행된 에이전트 작업의 도구 호출과 결과를 이어서 보여 주는 관리자용 기록 | [공식 문서](https://learn.chatgpt.com/docs/enterprise/compliance-api) |
 | Work Sync | Work Sync(작업 동기화) | 기기 간에 새 작업을 이어 가는 기능의 발표 당시 명칭. 로컬 자료를 쓰려면 별도 접근이 필요하다 | [공식 문서](https://learn.chatgpt.com/docs/whats-new/devday-2026) |
 | service account | 서비스 계정 | 개인 대신 자동화된 팀 업무가 사용하는 실행 신원 | [공식 문서](https://learn.chatgpt.com/docs/enterprise/teams) |
 | MCP Events | MCP Events | MCP 서버가 웹훅으로 보낸 변경 알림에 따라 요청한 작업을 실행하는 기능 | [공식 문서](https://learn.chatgpt.com/docs/whats-new/devday-2026) |
