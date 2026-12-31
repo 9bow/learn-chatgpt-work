@@ -14,16 +14,16 @@ estimated_minutes: 30
 references:
   - title: "Plugins"
     url: "https://learn.chatgpt.com/docs/plugins"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
   - title: "Skills & Plugins"
     url: "https://learn.chatgpt.com/docs/skills-and-plugins"
     accessed: "2026-12-26"
   - title: "Plugin controls (enterprise)"
     url: "https://learn.chatgpt.com/docs/enterprise/apps-and-connectors"
-    accessed: "2026-10-23"
-  - title: "Get started with ChatGPT Work"
-    url: "https://learn.chatgpt.com/docs/get-started-with-work"
-    accessed: "2026-12-26"
+    accessed: "2026-12-31"
+  - title: "Use ChatGPT for work"
+    url: "https://learn.chatgpt.com/docs/use-chatgpt-for-work"
+    accessed: "2026-12-31"
   - title: "Workspace connections"
     url: "https://learn.chatgpt.com/docs/enterprise/shared-connections"
     accessed: "2026-12-26"
@@ -52,7 +52,8 @@ ChatGPT는 그 도구의 허용된 정보와 동작을 이용해 프로젝트를
 - **플러그인(plugin)** 은 설치할 수 있는 **묶음**이다. 공식 용어집의 정의는
   "스킬·커넥터·도구 같은 기능들을 담아 ChatGPT와 Codex가 공유하는 유니버설
   디렉터리로 배포되는 설치형 번들"이다.
-- **커넥터(connector)** 는 그 묶음 안의 **한 부품**이다. ChatGPT나 Codex를
+- **커넥터(connector)** 는 그 묶음 안의 **한 부품**이다. 관리자 문서와 설정 화면에서는
+  같은 연결을 **앱(app)** 이라고 부르기도 한다. ChatGPT나 Codex를
   외부 서비스의 데이터와 동작에 연결하는 구성 요소다. 커넥터는
   MCP(Model Context Protocol) 서버가 뒤를 받친다.
 
@@ -89,7 +90,7 @@ ChatGPT는 그 도구의 허용된 정보와 동작을 이용해 프로젝트를
   light="/images/official/app/work-plugins.webp"
   alt="ChatGPT Work의 플러그인 라이브러리"
   caption="문서 캡처 시점의 참고 화면. 현재는 Customize > Plugins에서 라이브러리를 열고 필요한 것부터 설치한다"
-  source="https://learn.chatgpt.com/docs/get-started-with-work"
+  source="https://learn.chatgpt.com/docs/use-chatgpt-for-work"
 />
 
 플러그인 디렉터리는 탭으로 나뉜다. **OpenAI** 는 OpenAI가 만든 것,
@@ -161,11 +162,11 @@ Slack과 Drive에서 찾은 내용만 쓰고, 없는 항목은 "확인 필요"�
 플러그인은 개인이 마음대로 다 설치할 수 있는 구조가 아니다. 권한이 층으로
 나뉘어 있고, 층마다 관리 주체가 다르다.
 
-<DocImage
-  light="/images/generated/connected-tools.webp"
-  alt="승인된 업무 도구와 데이터가 권한 경계를 거쳐 연결되는 흐름"
-  caption="AI 생성 교육용 도해. 정확한 기능 조건과 세부 절차는 이 챕터의 본문 및 공식 참고 자료를 함께 확인한다"
-/>
+| 구분 | 관리자가 정한다 | 내가 정하거나 승인한다 |
+|---|---|---|
+| 제공 | 플러그인을 허용, 기본 설치, 역할별 설정, 차단 | 허용된 것 가운데 필요한 것을 설치 |
+| 계정 | 자동 로그인(managed authorization)이나 공유 계정 연결 | 내 업무 계정으로 로그인 |
+| 동작 | 읽기 전용 또는 승인된 쓰기 동작만 허용 | 요청이 뜰 때 대상과 내용을 확인하고 승인 |
 
 워크스페이스 관리자는 어떤 플러그인을 쓸 수 있게 할지, 어떤 사용자나 RBAC
 그룹에 접근을 줄지 정한다. 커넥터 단위로는 읽기 전용만 허용하거나, 승인된
@@ -182,7 +183,15 @@ Slack과 Drive에서 찾은 내용만 쓰고, 없는 항목은 "확인 필요"�
 
 ## 회사 계정 연결과 이벤트 구독
 
-**워크스페이스 연결(workspace connection)**은 관리자가 승인한 회사 계정을
+**관리형 승인**(managed authorization)은 Business와 Enterprise에 베타로 적용 중인 기능이다.
+관리자가 지원되는 플러그인마다 한 번 설정하면 직원은 따로 로그인하지 않고 **자기 업무 계정**으로
+연결된다. 기존 권한은 그대로 유지된다. 기본값은 꺼짐이고, 회사가 직접 만든 커스텀 플러그인은
+베타 대상이 아니다. Business에서는 그 플러그인을 쓸 수 있는 모든 사람에게 적용되고,
+Enterprise에서는 자동 로그인 대상을 더 좁힐 수 있다. 관리자는 플러그인 상세 화면의
+Managed authorization에서 **Set up**을 누른다. 자세한 조건은
+[플러그인 관리 문서](https://learn.chatgpt.com/docs/enterprise/apps-and-connectors)를 본다.
+
+**워크스페이스 연결**(workspace connection)은 관리자가 승인한 회사 계정을
 Team Tasks나 지원되는 `@ChatGPT` 업무에 제공한다. 연결 별칭과 실제 계정, 읽기·쓰기 범위, 유지보수 담당자를 확인한다.
 공유 계정으로 원본을 읽어도 결과를 받는 사람이 원본 링크를 열 수 있는지 별도로 시험한다.
 
@@ -218,7 +227,8 @@ Team Tasks나 지원되는 `@ChatGPT` 업무에 제공한다. 연결 별칭과 �
   별도로 설정한다. 플러그인 설치가 로컬 스크립트를 클라우드에 배포하는 것은 아니다.
 - **가용성이 계속 바뀐다.** 기능은 플랜·플랫폼·지역·롤아웃·워크스페이스 설정에
   따라 다르다. 플러그인마다 계정·플랜과 Desktop only 여부를 확인한다.
-  OpenAI API 키로 로그인한 경우에는 일부 퍼스트파티 플러그인을 쓸 수 없다.
+  OpenAI API 키로 Codex에 로그인하면 지원되는 OpenAI 선별 플러그인만 쓸 수 있고, 연결에
+  지원되지 않는 OAuth 기능이 필요한 플러그인은 제외된다.
 
 ## 정리
 

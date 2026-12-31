@@ -14,7 +14,7 @@ estimated_minutes: 35
 references:
   - title: "Computer Use"
     url: "https://learn.chatgpt.com/docs/computer-use"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
   - title: "Appshots"
     url: "https://learn.chatgpt.com/docs/appshots"
     accessed: "2026-12-26"
@@ -23,7 +23,7 @@ references:
     accessed: "2026-12-26"
   - title: "Browser"
     url: "https://learn.chatgpt.com/docs/browser"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -54,6 +54,11 @@ UI를 통해 조작하게 하는 데스크톱 기능"이다. ChatGPT가 macOS나
 Computer Use는 강력하지만 가장 먼저 꺼낼 도구는 아니다. 같은 일을 할 수 있는
 방법이 여러 개 있고, 아래 순서대로 검토하는 편이 안전하고 결과도 안정적이다.
 
+1. **플러그인·MCP 서버:** 데이터를 구조화해서 읽고 반복 작업을 안정적으로 실행한다.
+2. **내장 브라우저:** 웹 화면이면 여기서 열고 확인한다.
+3. **Appshots:** 보여 주기만 하면 되는 앱 화면을 전달한다.
+4. **Computer Use:** 앞의 셋으로 안 되고 앱을 직접 조작해야 할 때 쓴다.
+
 <DocImage
   light="/images/generated/connected-tools.webp"
   alt="승인된 업무 도구와 데이터가 권한 경계를 거쳐 연결되는 흐름"
@@ -80,12 +85,15 @@ Work와 Codex와 함께 제공된다. Windows 데스크톱 앱을 보고 클릭�
 
 설치 순서는 다음과 같다.
 
-1. 데스크톱 앱에서 ChatGPT 또는 Codex를 선택한다. 이전 ChatGPT 화면이라면 Work 탭을 연다.
-2. **Plugins > Computer Use** 를 열고 필요하면 **Install plugin** 을 선택한다.
-   **Enable** 이 보이면 그것을 선택한다.
-3. Computer Use 서버와 스킬 토글을 켜고 **Try now** 로 시작한다.
-4. **Settings > Computer use** 에서 앱 접근 상태를 확인한다. 앞으로도 허용한
-   앱은 **Always-allowed apps** 섹션에 모인다.
+1. 데스크톱 앱의 ChatGPT 대화에서 추론 수준을 **Instant보다 높게** 고른다. Codex에서 시작해도 된다.
+2. **Settings > Computer use** 를 열고 **Control** 아래의 **Any App** 을 찾는다. **Install** 이
+   보이면 눌러서 안내를 따르고, 스위치가 꺼져 있으면 켠다.
+3. 작업을 시작한다. 앱을 쓰기 전에 권한을 묻고, 앞으로도 허용한 앱은 같은 설정의
+   **Always-allowed apps** 에 모인다.
+
+**Any App** 이 없고 브라우저나 개별 앱의 스위치만 보일 수 있다. 그 스위치는 다른 데스크톱 앱의
+접근까지 허용하지 않는다. 회사 계정이라면 관리자에게 Computer Use 허용 여부를 묻는다.
+화면을 보고 판단하는 비중이 큰 작업에는 공식 문서가 GPT-6.3 Astra를 권한다.
 
 macOS에서는 두 가지 시스템 권한이 필요하다.
 
@@ -177,7 +185,8 @@ Appshots는 이럴 때 쓴다.
   수 있는 텍스트(스크롤 밖의 텍스트를 앱이 제공하는 경우 포함)가 함께 들어간다.
 - 대화에 추가되면 첨부 파일처럼 동작한다. 세션 파일에 로컬로 저장된다.
 - 기본적으로 새 대화가 시작되지만, 최근 60초 안에 어떤 대화와 상호작용했다면
-  그 대화에 붙는다. 연속으로 찍으면 같은 대화에 모인다.
+  그 대화에 붙는다. 연속으로 찍으면 같은 대화에 모인다. 설정의 **Appshot destination** 에서
+  현재 대화, 새 대화, 자동 중 하나로 고정할 수 있다.
 
 macOS 권한은 **Screen & System Audio Recording** (창 이미지 캡처)과 **Accessibility**
 (창의 텍스트 읽기)다. Computer Use와 뿌리가 같은 권한이다.

@@ -17,13 +17,13 @@ references:
     accessed: "2026-10-23"
   - title: "Introducing workspace agents in ChatGPT"
     url: "https://openai.com/index/introducing-workspace-agents-in-chatgpt/"
-    accessed: "2026-10-23"
+    accessed: "2026-12-31"
   - title: "Scale your team with workspace agents"
     url: "https://openai.com/business/workspace-agents/"
     accessed: "2026-10-05"
   - title: "Teams and Team Tasks"
     url: "https://learn.chatgpt.com/docs/enterprise/teams"
-    accessed: "2026-12-26"
+    accessed: "2026-12-31"
 ---
 
 import DocImage from '../../../components/learning/DocImage.astro';
@@ -57,6 +57,9 @@ ChatGPT나 Slack에서 함께 쓰고, 시간이 지나며 개선한다.
 | 트리거(trigger) | 에이전트를 시작시키는 것 | 일정("매 평일 오전 9시") 또는 수동 실행("지금 실행") |
 | 프로세스와 스킬 | 기대한 방식으로 작업을 완료하기 위해 따르는 단계 | 입력 검토, 빠진 정보 확인, 결과물 초안 작성, 인계 또는 다음 동작 |
 | 도구와 시스템 | 정보를 모으고, 허용되면 동작을 취하기 위해 쓸 수 있는 승인된 도구와 통합 | Slack, CRM, 사내 문서, 티켓 시스템, 공유 문서 |
+
+세 요소는 **트리거 → 프로세스(필요하면 스킬 사용) → 결과물** 순서로 이어지고, 도구와 시스템은
+프로세스가 자료를 읽거나 동작할 때마다 옆에서 쓰인다.
 
 <DocImage
   light="/images/generated/automation-cycle.webp"
@@ -139,11 +142,8 @@ Academy가 제시한 세 가지 예시를 표로 옮기면 다음과 같다.
 안내해 에이전트로 바꿔 준다. 재무·영업·마케팅 등을 위한 템플릿으로 빠르게 시작할
 수도 있다. 템플릿에는 내장 스킬과 추천 도구가 함께 들어 있다.
 
-<DocImage
-  light="/images/generated/automation-cycle.webp"
-  alt="스킬·예약 작업·사람 검토로 반복 업무를 안전하게 운영하는 순환"
-  caption="AI 생성 교육용 도해. 정확한 기능 조건과 세부 절차는 이 챕터의 본문 및 공식 참고 자료를 함께 확인한다"
-/>
+빌더와 나누는 대화는 결국 네 가지를 정하는 과정이다. 평문 설명, 도구, 트리거, 가드레일
+순서로 채우고, 미리보기로 시험한 다음 공유한다.
 
 **1) 평문으로 시작한다.** 에이전트 빌더 대화에서 이 에이전트가 할 일, 성공한 결과가
 어떤 모습인지, 따라야 할 제약을 설명한다. 빌더가 이를 단계가 정의된 명확한 워크플로로
@@ -223,6 +223,20 @@ Academy가 제시한 세 가지 예시를 표로 옮기면 다음과 같다.
 팀이 이미 이해하고 있는 **구체적이고 반복되는 워크플로**에 묶여 있을 때 가장 잘
 동작한다. 예시 프롬프트 한두 개를 함께 넣으면 다른 사람이 시작하기 쉬워진다.
 
+공유 권한은 세 단계다.
+
+| 권한 | 할 수 있는 일 |
+|---|---|
+| Can chat | 에이전트와 대화하고 지침과 도구를 포함한 구성을 본다 |
+| Can edit | 위에 더해 공유 초안을 고치고 새 버전을 게시한다 |
+| Owner | 권한 관리, 워크스페이스 배포, 삭제까지 한다 |
+
+대화만 할 수 있는 사람도 **지침과 도구 구성을 볼 수 있으므로** 지침에 비밀값을 적지 않는다.
+연결 계정은 더 조심한다. 만든 사람의 개인 계정으로 앱을 연결해 게시하면, 에이전트를 쓰는
+사람이 그 계정으로 볼 수 있는 자료에 닿을 수 있다.
+[도움말](https://help.openai.com/en/articles/20001143-chatgpt-workspace-agents-for-enterprise-and-business)은 공유 에이전트에 서비스 계정을 쓰고 권한을
+필요한 만큼만 주라고 권한다.
+
 에이전트는 ChatGPT와 Slack에서 쓸 수 있다. Slack에 배치하면 요청이 들어오는 대로
 받아 처리한다.
 
@@ -268,7 +282,7 @@ ChatGPT Enterprise와 Edu 관리자는 사용자 그룹이 접근할 수 있는 
 대한 가시성을 제공하며, 관리자는 필요하면 에이전트를 정지시킬 수 있다.
 
 <ConceptCard title="현재 제공 상태와 과거 발표를 구분한다">
-2026년 10월 23일 확인한 발표 페이지의 상단 갱신 안내는 **Business·Enterprise·Edu의
+2026년 12월 31일 확인한 발표 페이지의 상단 갱신 안내는 **Business·Enterprise·Edu의
 일반 제공**을 명시한다. 같은 페이지 본문에는 4월 출시 당시의 Teachers 포함 리서치 프리뷰와
 5월 6일 과금 시작 안내가 남아 있다. 이 역사적 문구를 현재의 플랜·가격표로 옮기지 않는다.
 실제 기능과 사용량은 현재 계정·워크스페이스 안내를 확인한다. Enterprise·Edu의 역할 기반
@@ -280,6 +294,9 @@ ChatGPT Enterprise와 Edu 관리자는 사용자 그룹이 접근할 수 있는 
 **Team Tasks**는 팀의 서비스 계정과 설정된 앱 연결로 클라우드에서 실행하는 일정·이벤트
 작업이다. 개인 예약을 여러 사람이 보는 것과 다르다. 관리자는 팀 생성과 팀 작업 생성·관리
 권한을 나누고, 팀 소유자는 허용된 연결의 실제 계정·데이터·동작 범위를 검토한다.
+
+팀은 **Settings > Teams > Create team**에서 만들고, 작업은 **Scheduled > + New Task**에서 **Team**으로
+전환해 만든다.
 
 작업은 만든 사람의 개인 메모리·커스텀 지침·대화 기록을 상속하지 않는다. 필요한 업무 지침과
 출처를 작업에 넣고 **Run now**로 시험한다. 새 팀원은 이전 실행과 생성 파일을 볼 수 있고,
