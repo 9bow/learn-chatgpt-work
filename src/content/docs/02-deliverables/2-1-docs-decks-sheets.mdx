@@ -7,7 +7,7 @@ learning_objectives:
   - "파일을 만드는 요청에 자료·파일 형식·구조·검토 기준을 담을 수 있다"
   - "미리보기와 주석(annotations)으로 결과물의 특정 부분만 고쳐 달라고 요청할 수 있다"
   - "기존 템플릿과 선호 형식을 따르게 하는 요청 방식을 쓸 수 있다"
-  - "스프레드시트 작업을 ChatGPT 안에서 할지 Excel·Google Sheets 안에서 할지 판단할 수 있다"
+  - "작업을 ChatGPT 안에서 할지 Excel·Google Sheets·PowerPoint·Word 안에서 할지 판단할 수 있다"
 prerequisites:
   - "1-4-models-and-credits"
 estimated_minutes: 35
@@ -153,10 +153,38 @@ Sheets는 **2026년 5월 5일 발표 갱신**에서 모든 플랜의 정식 제�
 | 강점 | 여러 자료를 합쳐 새 산출물을 만든다 | 기존 구조와 수식을 유지한다 |
 | 준비 | 파일 업로드 | ChatGPT for Excel·Google Sheets 설치, 워크스페이스 허용 |
 
-쓰기 전에 `chatgpt.com/apps/spreadsheets` 에서 ChatGPT for Excel 또는 Google Sheets를
-설치한다. Enterprise·Edu·교사 워크스페이스에서는 접근이 기본적으로 꺼져 있고 관리자가
-사용자별로 켜 준다. 기능은 플랜, 플랫폼, 지역, 롤아웃, 워크스페이스 설정에 따라 다르게
-보인다.
+Excel은 **홈 > 추가 기능**에서 ChatGPT를 찾아 추가하고, Google Sheets는 Google Workspace
+Marketplace에서 설치한 뒤 **확장 프로그램** 메뉴에서 연다. 역할 기반 접근 제어를 쓰는 조직에서는
+관리자가 먼저 켜야 할 수 있다. 기능은 플랜, 플랫폼, 지역, 롤아웃, 워크스페이스 설정에 따라
+다르게 보인다.
+
+### PowerPoint와 Word에서도 같은 추가 기능을 쓴다
+
+Microsoft Marketplace의 [ChatGPT 추가 기능](https://marketplace.microsoft.com/en-us/product/office/WA200010215) 하나로 Excel, PowerPoint, Word를 함께 지원한다.
+받은 파일을 내려받아 대화에 다시 올리는 대신, 열어 둔 문서의 사이드바에서 요청한다.
+
+| 앱 | 맡기기 좋은 일 | 확인한 제공 범위(2027년 1월 3일) |
+|---|---|---|
+| [Excel·Google Sheets](https://help.openai.com/articles/20001063) | 수식 오류 추적, 시나리오 탭 추가, 표 정리 | Free부터 Enterprise·Edu까지. Free와 Go는 사용량이 제한된다 |
+| [PowerPoint](https://help.openai.com/articles/20001242) | 기존 덱에 슬라이드 추가, 대상에 맞춰 줄이기, 이야기 흐름 점검 | Free부터 Enterprise·Edu까지. Free와 Go는 사용량이 제한된다 |
+| [Word](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes) | 메모로 초안 쓰기, 긴 문서 요약, 선택한 문장 수정, 제목과 서식 정리 | Business. 2026년 10월 1일부터 기본으로 켜진다. 개인 플랜 제공 여부는 확인하지 못했다 |
+
+세 가지를 기억한다.
+
+- **사용량은 공짜가 아니다.** 공유 사용 한도를 쓰는 계정에서는 추가 기능의 작업도 같은 한도에서
+  빠진다. 통합 문서나 덱이 클수록 더 많이 쓴다.
+- **대화가 남는 곳이 버전마다 다르다.** 순차 적용 중인 새 Office 추가 기능은 대화를 ChatGPT 기록에
+  저장한다. 이전 버전과 Google Sheets의 대화는 내 기기에 남는다. 새 버전 전환은 워크스페이스
+  단위이며 되돌릴 수 없으므로 소유자가 먼저 시험한다.
+- **원본은 복사해 두고 시작한다.** VBA와 매크로, 일부 고급 슬라이드 편집은 지원이 제한된다.
+  Microsoft가 파일 내용을 읽을 수 있다는 마켓플레이스 약관도 민감한 문서를 열기 전에 확인한다.
+
+```text
+이 덱에서 시장 현황 다음에 위험 요인 슬라이드를 한 장 추가해 주세요.
+편집하기 전에 어느 슬라이드를 왜 바꿀지 먼저 알려 주세요.
+기존 덱의 스타일을 따르고 앞뒤 슬라이드는 그대로 두세요.
+근거가 없는 위험은 쓰지 말고 확인할 질문으로 남겨 주세요.
+```
 
 ## 해보기
 
@@ -212,5 +240,6 @@ Sheets는 **2026년 5월 5일 발표 갱신**에서 모든 플랜의 정식 제�
 - 수정 요청에는 바꿀 것과 **그대로 둘 것**을 함께 적는다.
 - 기존 결과물 한 개를 견본으로 첨부하면 템플릿과 선호 형식을 훨씬 잘 따른다.
 - 새 시트는 ChatGPT 안에서, 기존 모델 수정은 Excel·Google Sheets 사이드바에서 다룬다.
+- 기존 덱과 문서는 PowerPoint·Word 사이드바에서도 고칠 수 있다. 제공 플랜과 대화 저장 위치를 확인한다.
 
 다음 챕터에서는 결과물을 만드는 재료, 즉 파일을 올리고 다루는 방법을 자세히 본다.
