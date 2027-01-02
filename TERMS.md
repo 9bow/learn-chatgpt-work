@@ -66,3 +66,10 @@ MCP는 수록된 **모델 컨텍스트 프로토콜(model context protocol)**의
 | progressive disclosure | 점진적 공개 | 필요한 스킬을 선택한 뒤 전체 지침과 자료를 불러오는 방식 | [공식 문서](https://learn.chatgpt.com/docs/skills-and-plugins) |
 | data residency | 데이터 레지던시 | 지원되는 저장 데이터가 유지될 지역에 관한 제품·계약 조건 | [공식 문서](https://learn.chatgpt.com/docs/enterprise/work-admin-faq) |
 | inference residency | 추론 레지던시 | 지원되는 추론 처리가 실행될 지역에 관한 제품·계약 조건 | [공식 문서](https://learn.chatgpt.com/docs/enterprise/work-admin-faq) |
+
+아래 두 항목은 2027-01-03에 terms.kr에서 찾지 못해 추가했다.
+
+| 용어 | 권장 표기 | 이 사이트에서의 뜻 | 근거 |
+|---|---|---|---|
+| add-in | 추가 기능 | Excel·PowerPoint·Word의 사이드바에서 ChatGPT를 쓰게 하는 확장 | [도움말](https://help.openai.com/articles/20001242) |
+| @ChatGPT | @ChatGPT | Slack·Microsoft Teams 대화에서 조직의 서비스 계정으로 답하는 어시스턴트 | [도움말](https://help.openai.com/articles/20001537) |

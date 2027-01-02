@@ -38,7 +38,7 @@
 1. **검증 불가능한 통계 금지.** 출처 없는 수치("생산성 40% 향상")는 절대 쓰지 않는다.
    1차 자료에 있는 수치(예: "플러그인 1,400개 이상", "Terra 20% 인하, Luna 80% 인하")만 쓰고
    출처를 남긴다.
-2. **날짜는 자료에 명시된 것만.** 최근 개정한 챕터의 사실 확인일은 **2026년 12월 26일**이다. 출처별 확인일은 각 챕터의 `accessed`에 기록한다. 과거 발표·화면은 당시 자료로 구분한다.
+2. **날짜는 자료에 명시된 것만.** 최근 개정한 챕터의 사실 확인일은 **2027년 1월 3일**이다. 출처별 확인일은 각 챕터의 `accessed`에 기록한다. 과거 발표·화면은 당시 자료로 구분한다.
    기능 출시 시점을 쓸 때는 `whats-new.md`의 주차 표기를 근거로 쓴다.
 3. **가용성 문구를 반드시 붙인다.** 기능은 플랜·플랫폼·지역·워크스페이스 설정·롤아웃에 따라
    다르다. 챕터마다 최소 1회 이 취지를 밝힌다(공식 문서의 상투 문구:
@@ -101,7 +101,9 @@ references:
   `enterprise/shared-connections`, `enterprise/teams`, `enterprise/compliance-api`,
   `dots/controls`, `space/agents`, `space/collaboration`, `enterprise/sites`,
   `whats-new/devday-2026`, `whats-new/chat-and-work`, `features/skydive`, `use-chatgpt-for-work`,
-  `whats-new/gpt-63-astra`, `linux/linux-app`, `dots/meetings`, `sites/usage-and-cost`, `enterprise/dots-security`
+  `whats-new/gpt-63-astra`, `linux/linux-app`, `dots/meetings`, `sites/usage-and-cost`, `enterprise/dots-security`, `enterprise/chatgpt-slack-and-teams`, `dots/channels`, `enterprise/dots-admin-guide`
+- `https://help.openai.com/en/articles/<번호>` 또는 `https://help.openai.com/articles/<번호>` — 열어 본 도움말만
+- `https://marketplace.microsoft.com/en-us/product/office/WA200010215` — 본문 링크 전용(ChatGPT Office 추가 기능)
 - `https://openai.com/chatgpt-work/`
 - `https://openai.com/policies/chatgpt-sites-terms/`
 - `https://openai.com/business/`, `https://openai.com/business/pricing`,
